@@ -1,0 +1,116 @@
+
+
+
+body {
+    background: linear-gradient(to bottom, #c5e8ff, #72baff);
+    font-family: Georgia, serif;
+    text-align: left;
+    margin: 0;
+    color: #101044;
+}
+
+header {
+    background: #2828d8;
+    padding: 15px;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0;
+    color: #08082c;
+    text-align: left;
+}
+
+nav {
+    text-align: left;
+    margin-top: 10px;
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline;
+    margin-right: 20px;
+}
+
+nav a {
+    color: #08082c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    padding: 30px 20px;
+    max-width: 850px;
+    margin: 0;
+    text-align: left;
+}
+
+main h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+main h3 {
+    font-size: 16px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+main p {
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+main img {
+    width: 55%;
+    max-width: 500px;
+    margin-top: 15px;
+    border-radius: 5px;
+    display: block;
+}
+
+.legenda {
+    font-style: italic;
+    font-size: 13px;
+}
+
+.quadro {
+    background: transparent;
+    padding: 10px 0;
+    margin: 20px 0;
+    max-width: 610px;
+    text-align: left;
+}
+
+.quadro h3 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #101044;
+}
+
+.quadro p {
+    margin-bottom: 15px;
+}
+
+.lembrete {
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+footer {
+    background: #3535df;
+    padding: 15px;
+    color: white;
+    margin-top: 20px;
+    font-size: 13px;
+}
